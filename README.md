@@ -1,60 +1,75 @@
-Hi 👋 My name is AMANUEL MARKOS WOLDEMARIAM
-===========================================
+# Hi 👋 I'm AMANUEL MARKOS WOLDEMARIAM
 
-Full-Stack Software Engineer | MERN | NestJS | Next.js | DevOps | ML
---------------------------------------------------------------------
+### Applied AI/ML Engineer · Software Engineer · AI Product Builder
 
-f you want something even stronger, here’s a polished version:
+I build **machine-learning and AI-powered applications** while bringing strong full-stack software engineering skills to the systems around them.
 
-I’m a full-stack software engineer with a strong focus on MERN, TypeScript, NestJS, and scalable backend architecture. I build real-world applications with production-grade standards — clean APIs, modular systems, secure authentication, CI/CD-ready setups, and optimized frontend interfaces using React and Next.js.
+My work sits at the intersection of **Machine Learning, AI Engineering, and Software Development**. I’m interested in taking an idea from data and experimentation all the way to a usable, maintainable product.
 
-My engineering style balances practicality and structure. I rely heavily on:
+### 🤖 AI / Machine Learning
 
-Domain-driven design
+I work primarily with **Python** and practical machine-learning workflows, including:
 
-API-first engineering
+* Data preprocessing, cleaning, and exploratory data analysis
+* Feature engineering and feature selection
+* Supervised and unsupervised learning
+* Classification, clustering, and prediction
+* Time-series and forecasting problems
+* Model evaluation and validation
+* Behavioral and customer analytics
+* ML inference and API deployment
+* Data processing with PySpark
 
-Type-safe development with TS
+I’m also exploring **LLM applications, Retrieval-Augmented Generation (RAG), embeddings, vector search, AI agents, and intelligent business systems**.
 
-Cloud-ready Docker environments
+### 💻 Software Engineering
 
-Reliable database design (PostgreSQL, MongoDB)
+My software-engineering background helps me turn AI capabilities into complete applications rather than isolated notebooks.
 
-Caching & performance using Redis
+I build with:
 
-On the ML side, I enjoy working on predictive models, customer behavior analysis, and intelligent automation using Python and standard ML libraries.
+* **Python, TypeScript, JavaScript**
+* **FastAPI, NestJS, Laravel, Node.js**
+* **React, Next.js**
+* **PostgreSQL, MariaDB, MongoDB**
+* **Redis**
+* **Docker**
+* REST APIs, authentication, RBAC, modular architecture, testing, and Git/GitHub
 
-I believe in solving problems by understanding the root cause, designing systems that can grow, and staying consistent with fundamentals — not chasing shortcuts.
+I particularly enjoy designing **backend services, data-driven applications, SaaS platforms, and business systems** that can integrate AI into real operational workflows.
 
-* 🌍  I'm based in Ethiopia
-* 🖥️  See my portfolio at [Aman Portfolio](http://amanuel-portfolio-0o7m.onrender.com)
-* ✉️  You can contact me at [amanuelmark747@gmail.com](mailto:amanuelmark747@gmail.com)
-* 🧠  I'm currently learning advanced NestJS
-* 👥  I'm looking to collaborate on mlan and ERP projects
+### 🧠 What I'm Building Toward
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://chakra-ui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/chakra-colored.svg" alt="Chakra UI" title="Chakra UI" width="36" height="36" /></a><a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/shadcnui-colored-dark.svg" alt="Shadcn/ui" title="Shadcn/ui" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" alt="Redux" title="Redux" width="36" height="36" /></a><a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" alt="Vue" title="Vue" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" alt="GraphQL" title="GraphQL" width="36" height="36" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" alt="NestJS" title="NestJS" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored-dark.svg" alt="Flask" title="Flask" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored-dark.svg" alt="Illustrator" title="Illustrator" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://thegraph.com/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/the-graph-colored.svg" alt="The Graph" title="The Graph" width="36" height="36" /></a><a href="https://www.terra.money/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/terra-colored.svg" alt="Terra" title="Terra" width="36" height="36" /></a><a href="https://solana.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/solana-colored.svg" alt="Solana" title="Solana" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored-dark.svg" alt="Django" title="Django" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a><a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" alt="PyTorch" title="PyTorch" width="36" height="36" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" /></a>
-</p>
+My long-term goal is to become a strong **AI/ML engineer and technical entrepreneur**, building AI-first products that solve concrete problems.
 
-### Socials
+I’m especially interested in:
 
-<p align="left"> <a href="https://www.github.com//aman-4848" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.x.com/amanuel_ma3368" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="Twitter" title="Twitter" /> </picture> </a> <a href="https://www.linkedin.com/in//www.linkedin.com/in/amanuel-markos-02280431a/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-<a href="https://www.github.com//aman-4848" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers//aman-4848?logo=github&style=for-the-badge&color=ec4899&labelColor=312e81" /></a>
-### Badges
+**Applied Machine Learning · AI Products · LLM Applications · RAG Systems · Intelligent Business Software · Predictive Analytics · AI Automation**
 
-<b>My GitHub Stats</b>
+I believe good AI products require more than a model. They require **good data, sound evaluation, reliable software architecture, useful interfaces, and a real problem worth solving.**
 
-<a href="http://www.github.com//aman-4848"><img src="https://github-readme-stats.vercel.app/api?username=/aman-4848&show_icons=true&hide=&count_private=true&title_color=f97316&text_color=ef4444&icon_color=ec4899&bg_color=312e81&hide_border=true&show_icons=true" alt="/aman-4848's GitHub stats" /></a>
+### 🚀 Selected Work
 
-<a href="http://www.github.com//aman-4848"><img src="https://github-readme-streak-stats.herokuapp.com/?user=/aman-4848&stroke=ef4444&background=312e81&ring=f97316&fire=f97316&currStreakNum=ef4444&currStreakLabel=f97316&sideNums=ef4444&sideLabels=ef4444&dates=ef4444&hide_border=true" /></a>
+Some areas I’ve worked on include:
 
-<a href="https://github.com//aman-4848" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=/aman-4848&langs_count=10&title_color=f97316&text_color=ef4444&icon_color=ec4899&bg_color=312e81&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+* **Customer / Foot-Traffic Intelligence** — ML-based behavioral analysis, classification, clustering, and forecasting
+* **Weather Impact Modeling** — predictive analysis using environmental and contextual data
+* **ML Inference Services** — deploying machine-learning models through FastAPI
+* **PrimeHealth** — full-stack healthcare management platform
+* **Pharmacy & Inventory Systems** — business-focused ERP applications
+* **AI Knowledge Copilot** — exploring RAG, embeddings, vector search, and LLM-powered business assistance
 
-### Support Me
+### 🌍 About Me
 
-<ul style="list-style-type: none; margin: 0;">
+* 🇪🇹 Based in Ethiopia
+* 🎓 BSc Software Engineering, Arba Minch University
+* 🔬 Focused on applied AI/ML and production software engineering
+* 🛠️ Building projects that connect **data → models → APIs → products**
+* 🤝 Interested in collaborating on **AI/ML, AI product, SaaS, and business-automation projects**
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/amanuelmarj"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
+### 🔗 Connect
 
-</ul>
+* 🌐 Portfolio: [Aman Portfolio](http://amanuel-portfolio-0o7m.onrender.com)
+* 💼 LinkedIn: [Amanuel Markos](https://www.linkedin.com/in/amanuel-markos-02280431a/)
+* 💻 GitHub: [aman-4848](https://github.com/aman-4848)
+* ✉️ Email: [amanuelmark747@gmail.com](mailto:amanuelmark747@gmail.com)
